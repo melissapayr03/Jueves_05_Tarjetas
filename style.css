@@ -1,0 +1,95 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, sans-serif;
+    margin:0;
+    background:#ffffff;
+    text-align: center;
+}
+
+/* Healthy recipes */
+header{
+    padding: 20px;
+    background:#35668e;
+    color:rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}  
+
+
+/* Container */
+.container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:40px;
+    flex-wrap:wrap
+}
+
+/* Tarjetas */
+.tarjeta{
+    background:white;
+    padding: 20px;
+    border-radius:10px;
+    width:300px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+    text-align: justify;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+.tarjeta h2{
+    text-align:center;
+    font-size: 25px;
+}
+
+.tarjeta img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:8px;
+    display:block;
+    margin:auto;
+}
+
+/* Footer */
+footer{
+    background:#35668e;
+    color:white;
+    display:flex;
+    padding:30px;
+    justify-content: center;
+    gap: 80px;
+    text-align: center;
+    align-items: center;
+
+}
+
+footer a{
+    color:white;
+    margin:5px 0;
+    text-align: left;
+    padding: 5px;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+.redes{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.logo{
+    text-align: center;
+}
+
+.logo img{
+   width: 40%;
+   border-radius: 5px;
+   justify-content: flex-end 
+}
+
+
+
